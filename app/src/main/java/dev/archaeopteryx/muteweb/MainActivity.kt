@@ -80,7 +80,7 @@ try{window.speechSynthesis.speak=function(){}}catch(x){}
             mediaPlaybackRequiresUserGesture = true
         }
         if (WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) {
-            WebViewCompat.addDocumentStartJavascript(web, JS, setOf("*"))
+            WebViewCompat.addDocumentStartJavaScript(web, JS, setOf("*"))
         }
         web.webChromeClient = object : WebChromeClient() {
             override fun onProgressChanged(v: WebView, p: Int) { progress.progress = p }
